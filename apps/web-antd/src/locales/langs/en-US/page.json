@@ -5,11 +5,26 @@
     "codeLogin": "Code Login",
     "qrcodeLogin": "Qr Code Login",
     "forgetPassword": "Forget Password",
-    "profile": "Profile"
+    "profile": "Profile",
+    "departmentSelect": {
+      "menuTitle": "Select Department",
+      "title": "Select Department",
+      "subtitle": "Choose the department workspace for this session.",
+      "aTitle": "Department A",
+      "aDescription": "Enter the a.domain1 workspace",
+      "bTitle": "Department B",
+      "bDescription": "Enter the b.domain1 workspace",
+      "requiredTip": "Choose a department to continue"
+    }
   },
   "dashboard": {
     "title": "Dashboard",
     "analytics": "Analytics",
     "workspace": "Workspace"
+  },
+  "skills": {
+    "title": "Skills",
+    "skill1": "Skill 1",
+    "skill2": "Skill 2"
   }
 }

@@ -5,11 +5,26 @@
     "codeLogin": "验证码登录",
     "qrcodeLogin": "二维码登录",
     "forgetPassword": "忘记密码",
-    "profile": "个人中心"
+    "profile": "个人中心",
+    "departmentSelect": {
+      "menuTitle": "选择部门",
+      "title": "选择进入部门",
+      "subtitle": "请选择本次登录要进入的部门工作区。",
+      "aTitle": "A 部门",
+      "aDescription": "进入 a.domain1 工作区",
+      "bTitle": "B 部门",
+      "bDescription": "进入 b.domain1 工作区",
+      "requiredTip": "请选择一个部门后继续"
+    }
   },
   "dashboard": {
     "title": "概览",
     "analytics": "分析页",
     "workspace": "工作台"
+  },
+  "skills": {
+    "title": "技能",
+    "skill1": "技能1",
+    "skill2": "技能2"
   }
 }
